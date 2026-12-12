@@ -14,7 +14,7 @@ while [ $guess -ne $actual ]; do
     if ! [[ $guess =~ ^[0-9]+$ ]]; 
     then
         echo "Please enter a valid number."
-    elif [[ $guess -lt $actual ]]; ba
+    elif [[ $guess -lt $actual ]];
     then
         echo "Too low, try again."
     elif [[ $guess -gt $actual ]]; 
