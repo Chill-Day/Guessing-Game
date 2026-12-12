@@ -11,9 +11,14 @@ echo "How many files are in the current directory?"
 
 while [ $guess -ne $actual ]; do
     read guess
-    if [ $guess -lt $actual ]; then
+    if ! [[ $guess =~ ^[0-9]+$ ]]; 
+    then
+        echo "Please enter a valid number."
+    elif [[ $guess -lt $actual ]]; ba
+    then
         echo "Too low, try again."
-    elif [ $guess -gt $actual ]; then
+    elif [[ $guess -gt $actual ]]; 
+    then
         echo "Too high, try again."
     else
         echo "Ding! Ding! Ding! Ding! You guessed the correct"
